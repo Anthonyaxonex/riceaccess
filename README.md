@@ -141,10 +141,18 @@ Use this secret for SSH password authentication.
 ### SSH Access
 
 ```bash
-ssh rice@172.20.0.2
+ssh root@172.20.0.2
 ```
 
 Password: Use the secret displayed by the client (e.g., `7xseikjdqsek`)
+
+**Verified Working Example:**
+```bash
+# After starting the client and seeing the secret
+ssh root@172.20.0.2
+# Enter the secret as password when prompted
+# Example robot system: NixOS 22.11 running on Linux 5.15.95
+```
 
 ### Other Services
 
