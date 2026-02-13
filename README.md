@@ -9,8 +9,32 @@ Complete guide to installing and using Rice Access for remote robot connectivity
 - Internet connection
 - RiceCore account credentials
 - Robot entity ID
+- RiceCore CA certificate file
 
-## Installation Steps
+## Quick Start (Automated Setup)
+
+For automatic installation, use the provided setup script:
+
+```bash
+# Clone or download the repository
+cd rice-access-master
+
+# Run the automated setup script
+./setup.sh
+```
+
+The script will:
+1. Install system dependencies (libssl-dev, pkg-config, build-essential)
+2. Install Rust toolchain (if not already installed)
+3. Build Rice Access from source
+4. Set network capabilities on the client binary
+5. Configure your RiceCore credentials
+6. Verify CA certificate
+7. Optionally connect to a robot immediately
+
+**Note:** You'll be prompted for your RiceCore email and password during setup.
+
+## Manual Installation Steps
 
 ### 1. Install System Dependencies
 
