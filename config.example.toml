@@ -1,0 +1,11 @@
+[auth]
+endpoint = "https://api0.ricerobotics.com/auth"
+username = "@ricerobotics.com"
+#password = "" ## Read from env RICECORE_PASSWORD if not provided
+
+[mqtt]
+ca_file = "RiceRoboticsCA.pem"
+brokers = [
+    "core0.tyo.ricerobotics.com",
+    "core1.tyo.ricerobotics.com"
+]
